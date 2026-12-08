@@ -46,7 +46,7 @@ Full-stack developer currently pursuing my Bachelor's degree in Computer Science
 - Check out my [portfolio](https://shriyash.dev)
 - Check out my [blogs](https://blog.shriyash.dev)
 
-if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
+If you like what I build, you can buy me a coffee ☕
 
 <a href="https://ko-fi.com/R7S629XR77" target="_blank"><img src="/buy-me-coffee.webp" alt="Buy Me A Coffee" width="150" ></a>
 
