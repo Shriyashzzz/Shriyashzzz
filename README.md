@@ -30,11 +30,6 @@ Full-stack developer currently pursuing my Bachelor's degree in Computer Science
 </picture>
 
 
-if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
-
-<a href="https://ko-fi.com/R7S629XR77" target="_blank"><img src="/buy-me-coffee.webp" alt="Buy Me A Coffee" width="150" ></a>
-
-
 ## What am I doing currently?
 - At the end of the marathon for [The Odin Project](https://www.theodinproject.com/).
 - Working on [mangaTracker](https://mangatracker.xyz)
@@ -50,6 +45,10 @@ if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
 - Connect with me on [LinkedIn](https://www.linkedin.com/in/shriyashdev/)
 - Check out my [portfolio](https://shriyash.dev)
 - Check out my [blogs](https://blog.shriyash.dev)
+
+if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
+
+<a href="https://ko-fi.com/R7S629XR77" target="_blank"><img src="/buy-me-coffee.webp" alt="Buy Me A Coffee" width="150" ></a>
 
 <!--
 
