@@ -38,16 +38,16 @@ if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
 ## What am I doing currently?
 - At the end of the marathon for [The Odin Project](https://www.theodinproject.com/).
 - Working on [mangaTracker](https://mangatracker.xyz)
-- Working on an privacy focused cross-platform messaging app with React for web & React Native with Expo Framework mobile devices + Express on BE. *(Looking for collaboraters, almost done with the backend, some tests remaining)*
+- Working on a privacy-focused cross-platform messaging app with React for web & React Native with Expo Framework mobile devices + Express on BE. *(Looking for collaborators, almost done with the backend, some tests remaining)*
 - Actively building & participating in hackathons.
-- Looking to collaborate with more people to work on cool stuffs ;)
+- Looking to collaborate with more people to work on cool stuff ;)
 - I also write [blogs](https://blog.shriyash.dev) over here ;)
 
 
   
-## Stay in tune ?
+## Stay in touch
 
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/shriyash-ghimire-73b385257/)
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/shriyashdev/)
 - Check out my [portfolio](https://shriyash.dev)
 - Check out my [blogs](https://blog.shriyash.dev)
 
