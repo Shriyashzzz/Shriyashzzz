@@ -31,10 +31,9 @@ Full-stack developer currently pursuing my Bachelor's degree in Computer Science
 
 
 ## What am I doing currently?
+- Enjoying my winter break after a long semester ;p
 - At the end of the marathon for [The Odin Project](https://www.theodinproject.com/).
 - Working on [mangaTracker](https://mangatracker.xyz)
-- Working on a privacy-focused cross-platform messaging app with React for web & React Native with Expo Framework mobile devices + Express on BE. *(Looking for collaborators, almost done with the backend, some tests remaining)*
-- Actively building & participating in hackathons.
 - Looking to collaborate with more people to work on cool stuff ;)
 - I also write [blogs](https://blog.shriyash.dev) over here ;)
 
